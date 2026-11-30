@@ -1,0 +1,30 @@
+Global Fashion Retail – SQL & Power BI Analytics Capstone
+
+This project uses raw retail transaction data covering January 2023 to March 2025 to perform comprehensive business analysis using MySQL Workbench and Microsoft Power BI.
+
+The raw dataset consists of five relational tables:
+
+1. **Transactions:** Invoice ID, Date, Customer ID, Product ID, Store ID, Quantity, Line Total and Transaction Type.
+2. **Customers:** Customer ID, Country, City and Customer Segment.
+3. **Products:** Product ID, Category, Sub Category and Unit Price.
+4. **Stores:** Store ID, Country and City.
+5. **Discounts:** Category, Sub Category, Start Date, End Date, Discount and Description.
+
+The project involves advanced SQL analysis across 10 business questions, covering customer demographics, sales and returns, category performance, payment methods, promotional effectiveness, customer loyalty, store rankings, price bands, basket size and monthly revenue growth.
+
+An interactive five-page Power BI dashboard presents insights into:
+- Sales and Returns Overview
+- Geographic Performance
+- Category and Product Insights
+- Promotion Effectiveness
+- Customer Behaviour
+
+**Key findings include:**
+- ₹28.18 billion in total revenue.
+- 4.68% returned transactions.
+- 85.97% repeat customers.
+- 80% of transactions through credit cards.
+- Feminine category contributing approximately 50% of revenue.
+- ₹6.88K average order value.
+
+The presentation concludes with strategic recommendations for promotion optimization, return reduction, inventory planning and customer retention.
